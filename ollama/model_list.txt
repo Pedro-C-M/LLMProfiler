@@ -1,1 +1,3 @@
-gemma4:e2b
+hf.co/Pedro-CM/tfm-Llama-3.1-8B-Instruct-Q4_K_M:Q4_K_M
+hf.co/Pedro-CM/tfm-Qwen3.5-4B-Q4_K_M:Q4_K_M
+hf.co/Pedro-CM/tfm-gemma-4-E4B-it-Q4_K_M:Q4_K_M
